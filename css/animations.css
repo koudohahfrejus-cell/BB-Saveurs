@@ -1,0 +1,118 @@
+/* ==========================================
+   ANIMATIONS BB SAVEURS
+   ========================================== */
+
+
+
+.btn {
+
+    transition:0.3s ease;
+
+}
+
+
+.btn:hover {
+
+    transform:translateY(-5px);
+
+    opacity:0.9;
+
+}
+
+
+
+
+
+.product-card {
+
+    transition:0.3s ease;
+
+}
+
+
+
+.product-card:hover {
+
+    transform:translateY(-10px);
+
+}
+
+
+
+
+
+.nav-links a {
+
+    transition:0.3s ease;
+
+}
+
+
+
+
+
+.hero-content {
+
+    animation: apparition 1.2s ease;
+
+}
+
+
+
+@keyframes apparition {
+
+
+from {
+
+    opacity:0;
+    transform:translateY(30px);
+
+}
+
+
+to {
+
+    opacity:1;
+    transform:translateY(0);
+
+}
+
+
+}
+
+/* Animation hamburger */
+
+
+.hamburger span {
+
+    transition:0.3s ease;
+
+}
+
+
+
+#menu-toggle:checked + .hamburger span:nth-child(1){
+
+    transform:
+    translateY(10px)
+    rotate(45deg);
+
+}
+
+
+
+#menu-toggle:checked + .hamburger span:nth-child(2){
+
+    opacity:0;
+
+}
+
+
+
+#menu-toggle:checked + .hamburger span:nth-child(3){
+
+    transform:
+    translateY(-10px)
+    rotate(-45deg);
+
+}
